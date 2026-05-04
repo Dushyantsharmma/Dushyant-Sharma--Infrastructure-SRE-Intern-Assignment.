@@ -204,9 +204,15 @@ node mock_signals.js
 
 ---
 
-## Final Status
-**Assignment Status**: Completed  
-**System Readiness**: Production-Grade  
+## 🤝 Connect with Me
+
+<p align="center">
+  <a href="mailto:227dushyantsharma@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email-red?style=flat&logo=gmail"></a>
+  <a href="https://linkedin.com/in/dushyant-sharma-3619b420b/"><img src="https://img.shields.io/badge/LinkedIn-Dushyant%20Sharma-blue?style=flat&logo=linkedin"></a>
+  <a href="https://instagram.com/dushyantshharmaa_"><img src="https://img.shields.io/badge/Instagram-@dushyantshharmaa__-e4405f?style=flat&logo=instagram&logoColor=white"></a>
+  <a href="https://github.com/dushyantsharmma"><img src="https://img.shields.io/badge/GitHub-dushyantsharmma-181717?style=flat&logo=github"></a>
+  <a href="https://www.credly.com/users/dushyant-sharma.c2136780/"><img src="https://img.shields.io/badge/Credly-Badges-orange?style=flat&logo=credly"></a>
+  <a href="https://www.cloudskillsboost.google/public_profiles/c4374c70-f738-4169-9231-67712627075a"><img src="https://img.shields.io/badge/Google%20Cloud-Badges-blue?style=flat&logo=googlecloud"></a>
+</p>
 
 ---
-**Developed for the Zeotap SRE Internship Assignment.**
